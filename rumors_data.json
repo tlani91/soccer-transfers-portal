@@ -1,15 +1,26 @@
 {
-  "last_updated": "2026-12-06T17:19:13.955959+00:00",
+  "last_updated": "2026-12-06T23:29:16.768846+00:00",
   "items": [
     {
-      "title": "MLS announce radical overhaul from 2027/28 to align with top football leagues",
-      "link": "https://www.flashscore.com/news/mls-announce-radical-overhaul-from-2027-28-to-align-with-top-football-leagues/IkC8lYyI/",
+      "title": "Arsenal find out Adam Wharton asking price",
+      "link": "https://www.transfernewslive.com/transfer-news/arsenal-find-out-adam-wharton-asking-price/",
       "description": "",
-      "source_id": "flashscore",
-      "source_name": "Flashscore",
-      "byline": "Flashscore",
+      "source_id": "ddl",
+      "source_name": "Deadline Day Live",
+      "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796577553.454942,
+      "epoch": 1796599753.9298224,
+      "approx_time": true
+    },
+    {
+      "title": "Paris Saint-Germain prepare \u20ac120M move for Arsenal transfer target",
+      "link": "https://www.transfernewslive.com/transfer-news/paris-saint-germain-prepare-e120m-move-for-arsenal-transfer-target/",
+      "description": "",
+      "source_id": "ddl",
+      "source_name": "Deadline Day Live",
+      "byline": "Transfer News Live",
+      "pub_date_raw": "",
+      "epoch": 1796599453.9298224,
       "approx_time": true
     },
     {
@@ -20,7 +31,18 @@
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796577550.8627098,
+      "epoch": 1796599153.9298224,
+      "approx_time": true
+    },
+    {
+      "title": "MLS announce radical overhaul from 2027/28 to align with top football leagues",
+      "link": "https://www.flashscore.com/news/mls-announce-radical-overhaul-from-2027-28-to-align-with-top-football-leagues/IkC8lYyI/",
+      "description": "",
+      "source_id": "flashscore",
+      "source_name": "Flashscore",
+      "byline": "Flashscore",
+      "pub_date_raw": "",
+      "epoch": 1796598856.2679415,
       "approx_time": true
     },
     {
@@ -31,29 +53,7 @@
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796577250.8627098,
-      "approx_time": true
-    },
-    {
-      "title": "Bournemouth star drops fresh Manchester United transfer hint",
-      "link": "https://www.transfernewslive.com/transfer-news/bournemouth-star-drops-fresh-manchester-united-transfer-hint/",
-      "description": "",
-      "source_id": "ddl",
-      "source_name": "Deadline Day Live",
-      "byline": "Transfer News Live",
-      "pub_date_raw": "",
-      "epoch": 1796576950.8627098,
-      "approx_time": true
-    },
-    {
-      "title": "Manchester United, Liverpool and Chelsea target hands transfer request",
-      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-liverpool-and-chelsea-target-hands-transfer-request/",
-      "description": "",
-      "source_id": "ddl",
-      "source_name": "Deadline Day Live",
-      "byline": "Transfer News Live",
-      "pub_date_raw": "",
-      "epoch": 1796576650.8627098,
+      "epoch": 1796598853.9298224,
       "approx_time": true
     },
     {
@@ -64,18 +64,18 @@
       "source_name": "Flashscore",
       "byline": "Flashscore",
       "pub_date_raw": "",
-      "epoch": 1796576353.454942,
+      "epoch": 1796598556.2679415,
       "approx_time": true
     },
     {
-      "title": "Manchester United prepare unexpected Lisandro Martinez move as Barcelona and Atletico Madrid make decisions",
-      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-prepare-unexpected-lisandro-martinez-move-as-barcelona-and-atletico-madrid-make-decisions/",
+      "title": "Bournemouth star drops fresh Manchester United transfer hint",
+      "link": "https://www.transfernewslive.com/transfer-news/bournemouth-star-drops-fresh-manchester-united-transfer-hint/",
       "description": "",
       "source_id": "ddl",
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796576350.8627098,
+      "epoch": 1796598553.9298224,
       "approx_time": true
     },
     {
@@ -86,18 +86,18 @@
       "source_name": "Flashscore",
       "byline": "Flashscore",
       "pub_date_raw": "",
-      "epoch": 1796576053.454942,
+      "epoch": 1796598256.2679415,
       "approx_time": true
     },
     {
-      "title": "Manchester United receive bizarre transfer demand from two Argentine stars ahead of January",
-      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-receive-bizarre-transfer-demand-from-two-argentine-stars-ahead-of-january/",
+      "title": "Manchester United, Liverpool and Chelsea target hands transfer request",
+      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-liverpool-and-chelsea-target-hands-transfer-request/",
       "description": "",
       "source_id": "ddl",
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796576050.8627098,
+      "epoch": 1796598253.9298224,
       "approx_time": true
     },
     {
@@ -108,7 +108,29 @@
       "source_name": "Flashscore",
       "byline": "Flashscore",
       "pub_date_raw": "",
-      "epoch": 1796575753.454942,
+      "epoch": 1796597956.2679415,
+      "approx_time": true
+    },
+    {
+      "title": "Manchester United prepare unexpected Lisandro Martinez move as Barcelona and Atletico Madrid make decisions",
+      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-prepare-unexpected-lisandro-martinez-move-as-barcelona-and-atletico-madrid-make-decisions/",
+      "description": "",
+      "source_id": "ddl",
+      "source_name": "Deadline Day Live",
+      "byline": "Transfer News Live",
+      "pub_date_raw": "",
+      "epoch": 1796597953.9298224,
+      "approx_time": true
+    },
+    {
+      "title": "Manchester United receive bizarre transfer demand from two Argentine stars ahead of January",
+      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-receive-bizarre-transfer-demand-from-two-argentine-stars-ahead-of-january/",
+      "description": "",
+      "source_id": "ddl",
+      "source_name": "Deadline Day Live",
+      "byline": "Transfer News Live",
+      "pub_date_raw": "",
+      "epoch": 1796597653.9298224,
       "approx_time": true
     },
     {
@@ -119,29 +141,7 @@
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796575750.8627098,
-      "approx_time": true
-    },
-    {
-      "title": "Manchester United and Tottenham Hotspur battle to sign Chinese wonderkid",
-      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-and-tottenham-hotspur-battle-to-sign-chinese-wonderkid/",
-      "description": "",
-      "source_id": "ddl",
-      "source_name": "Deadline Day Live",
-      "byline": "Transfer News Live",
-      "pub_date_raw": "",
-      "epoch": 1796575450.8627098,
-      "approx_time": true
-    },
-    {
-      "title": "Manchester United leave Real Madrid amused with \u00a367M transfer pursuit",
-      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-leave-real-madrid-amused-with-67m-transfer-pursuit/",
-      "description": "",
-      "source_id": "ddl",
-      "source_name": "Deadline Day Live",
-      "byline": "Transfer News Live",
-      "pub_date_raw": "",
-      "epoch": 1796575150.8627098,
+      "epoch": 1796597353.9298224,
       "approx_time": true
     },
     {
@@ -152,18 +152,18 @@
       "source_name": "Flashscore",
       "byline": "Flashscore",
       "pub_date_raw": "",
-      "epoch": 1796574853.454942,
+      "epoch": 1796597056.2679415,
       "approx_time": true
     },
     {
-      "title": "Liverpool set to battle Chelsea and Manchester City for Tottenham Hotspur star",
-      "link": "https://www.transfernewslive.com/transfer-news/liverpool-set-to-battle-chelsea-and-manchester-city-for-tottenham-hotspur-star/",
+      "title": "Manchester United and Tottenham Hotspur battle to sign Chinese wonderkid",
+      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-and-tottenham-hotspur-battle-to-sign-chinese-wonderkid/",
       "description": "",
       "source_id": "ddl",
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796574850.8627098,
+      "epoch": 1796597053.9298224,
       "approx_time": true
     },
     {
@@ -174,18 +174,18 @@
       "source_name": "Flashscore",
       "byline": "Flashscore",
       "pub_date_raw": "",
-      "epoch": 1796574553.454942,
+      "epoch": 1796596756.2679415,
       "approx_time": true
     },
     {
-      "title": "Arsenal and Chelsea transfer target stalls contract talks",
-      "link": "https://www.transfernewslive.com/transfer-news/arsenal-and-chelsea-transfer-target-stalls-contract-talks/",
+      "title": "Manchester United leave Real Madrid amused with \u00a367M transfer pursuit",
+      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-leave-real-madrid-amused-with-67m-transfer-pursuit/",
       "description": "",
       "source_id": "ddl",
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796574550.8627098,
+      "epoch": 1796596753.9298224,
       "approx_time": true
     },
     {
@@ -196,7 +196,29 @@
       "source_name": "Flashscore",
       "byline": "Flashscore",
       "pub_date_raw": "",
-      "epoch": 1796574253.454942,
+      "epoch": 1796596456.2679415,
+      "approx_time": true
+    },
+    {
+      "title": "Liverpool set to battle Chelsea and Manchester City for Tottenham Hotspur star",
+      "link": "https://www.transfernewslive.com/transfer-news/liverpool-set-to-battle-chelsea-and-manchester-city-for-tottenham-hotspur-star/",
+      "description": "",
+      "source_id": "ddl",
+      "source_name": "Deadline Day Live",
+      "byline": "Transfer News Live",
+      "pub_date_raw": "",
+      "epoch": 1796596453.9298224,
+      "approx_time": true
+    },
+    {
+      "title": "Arsenal and Chelsea transfer target stalls contract talks",
+      "link": "https://www.transfernewslive.com/transfer-news/arsenal-and-chelsea-transfer-target-stalls-contract-talks/",
+      "description": "",
+      "source_id": "ddl",
+      "source_name": "Deadline Day Live",
+      "byline": "Transfer News Live",
+      "pub_date_raw": "",
+      "epoch": 1796596153.9298224,
       "approx_time": true
     },
     {
@@ -207,29 +229,7 @@
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796574250.8627098,
-      "approx_time": true
-    },
-    {
-      "title": "Barcelona plot ambitious triple Manchester City transfer raid",
-      "link": "https://www.transfernewslive.com/transfer-news/barcelona-plot-ambitious-triple-manchester-city-transfer-raid/",
-      "description": "",
-      "source_id": "ddl",
-      "source_name": "Deadline Day Live",
-      "byline": "Transfer News Live",
-      "pub_date_raw": "",
-      "epoch": 1796573950.8627098,
-      "approx_time": true
-    },
-    {
-      "title": "Manchester United join race for \u20ac40M Serie A defender",
-      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-join-race-for-e40m-serie-a-defender/",
-      "description": "",
-      "source_id": "ddl",
-      "source_name": "Deadline Day Live",
-      "byline": "Transfer News Live",
-      "pub_date_raw": "",
-      "epoch": 1796573650.8627098,
+      "epoch": 1796595853.9298224,
       "approx_time": true
     },
     {
@@ -240,29 +240,29 @@
       "source_name": "Flashscore",
       "byline": "Flashscore",
       "pub_date_raw": "",
-      "epoch": 1796573353.454942,
+      "epoch": 1796595556.2679415,
       "approx_time": true
     },
     {
-      "title": "Chelsea offer seven-year contract to Premier League midfielder as January transfer talks begin",
-      "link": "https://www.transfernewslive.com/transfer-news/chelsea-offer-seven-year-contract-to-premier-league-midfielder-as-january-transfer-talks-begin/",
+      "title": "Barcelona plot ambitious triple Manchester City transfer raid",
+      "link": "https://www.transfernewslive.com/transfer-news/barcelona-plot-ambitious-triple-manchester-city-transfer-raid/",
       "description": "",
       "source_id": "ddl",
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796573350.8627098,
+      "epoch": 1796595553.9298224,
       "approx_time": true
     },
     {
-      "title": "Manchester United make fresh approach for \u20ac25M Argentina international",
-      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-make-fresh-approach-for-e25m-argentina-international/",
+      "title": "Manchester United join race for \u20ac40M Serie A defender",
+      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-join-race-for-e40m-serie-a-defender/",
       "description": "",
       "source_id": "ddl",
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796573050.8627098,
+      "epoch": 1796595253.9298224,
       "approx_time": true
     },
     {
@@ -273,7 +273,40 @@
       "source_name": "Flashscore",
       "byline": "Flashscore",
       "pub_date_raw": "",
-      "epoch": 1796572753.454942,
+      "epoch": 1796594956.2679415,
+      "approx_time": true
+    },
+    {
+      "title": "Chelsea offer seven-year contract to Premier League midfielder as January transfer talks begin",
+      "link": "https://www.transfernewslive.com/transfer-news/chelsea-offer-seven-year-contract-to-premier-league-midfielder-as-january-transfer-talks-begin/",
+      "description": "",
+      "source_id": "ddl",
+      "source_name": "Deadline Day Live",
+      "byline": "Transfer News Live",
+      "pub_date_raw": "",
+      "epoch": 1796594953.9298224,
+      "approx_time": true
+    },
+    {
+      "title": "Flashscore sources: Richarlison keen on Man Utd move but transfer carries risks",
+      "link": "https://www.flashscore.com/news/flashscore-sources-richarlison-keen-on-man-utd-move-but-transfer-carries-risks/pnwat3AC/",
+      "description": "",
+      "source_id": "flashscore",
+      "source_name": "Flashscore",
+      "byline": "Flashscore",
+      "pub_date_raw": "",
+      "epoch": 1796594656.2679415,
+      "approx_time": true
+    },
+    {
+      "title": "Manchester United make fresh approach for \u20ac25M Argentina international",
+      "link": "https://www.transfernewslive.com/transfer-news/manchester-united-make-fresh-approach-for-e25m-argentina-international/",
+      "description": "",
+      "source_id": "ddl",
+      "source_name": "Deadline Day Live",
+      "byline": "Transfer News Live",
+      "pub_date_raw": "",
+      "epoch": 1796594653.9298224,
       "approx_time": true
     },
     {
@@ -284,51 +317,7 @@
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796572750.8627098,
-      "approx_time": true
-    },
-    {
-      "title": "Chelsea reach agreement on Estevao Willian transfer - FootballTransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYjU3OUVieFd3ZGVocUJRTzU1QmtwX1d5X2t2TUktcWxXdnJLYk9IVGFzQk1TRjZyQVVjM0V0Y3BnblNsV0duQ25BRU80Z19DanB5Nm13YmJIdUZYWGhXQ19lWDZPaTFqa1NHUlAyNURiYWx2Ukd5eWNzNXVMVjB5VVprclJ0b0pvY25FMmZXdjYwdVROQzQ3TEx1Z0FLQ1hXNERUVERYSHlUYlBsWXEybmszOWIwN2I0N2RBYmNEWWd3Zi1tN2k3OWdibmVfMVhv?oc=5",
-      "description": "Chelsea reach agreement on Estevao Willian transfer FootballTransfers.com",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
-      "byline": "",
-      "pub_date_raw": "Sun, 06 Dec 2026 15:55:00 GMT",
-      "epoch": 1796572500.0,
-      "approx_time": false
-    },
-    {
-      "title": "Flashscore sources: Richarlison keen on Man Utd move but transfer carries risks",
-      "link": "https://www.flashscore.com/news/flashscore-sources-richarlison-keen-on-man-utd-move-but-transfer-carries-risks/pnwat3AC/",
-      "description": "",
-      "source_id": "flashscore",
-      "source_name": "Flashscore",
-      "byline": "Flashscore",
-      "pub_date_raw": "",
-      "epoch": 1796572453.454942,
-      "approx_time": true
-    },
-    {
-      "title": "Bayern Munich make fresh attempt to sign Liverpool star",
-      "link": "https://www.transfernewslive.com/transfer-news/bayern-munich-make-fresh-attempt-to-sign-liverpool-star/",
-      "description": "",
-      "source_id": "ddl",
-      "source_name": "Deadline Day Live",
-      "byline": "Transfer News Live",
-      "pub_date_raw": "",
-      "epoch": 1796572450.8627098,
-      "approx_time": true
-    },
-    {
-      "title": "Chelsea target next Enzo Fernandez with \u20ac100M release clause",
-      "link": "https://www.transfernewslive.com/transfer-news/chelsea-target-next-enzo-fernandez-with-e100m-release-clause/",
-      "description": "",
-      "source_id": "ddl",
-      "source_name": "Deadline Day Live",
-      "byline": "Transfer News Live",
-      "pub_date_raw": "",
-      "epoch": 1796572150.8627098,
+      "epoch": 1796594353.9298224,
       "approx_time": true
     },
     {
@@ -339,51 +328,29 @@
       "source_name": "Flashscore",
       "byline": "Flashscore",
       "pub_date_raw": "",
-      "epoch": 1796571853.454942,
+      "epoch": 1796594056.2679415,
       "approx_time": true
     },
     {
-      "title": "Arsenal make major breakthrough in pursuit of Nico Paz",
-      "link": "https://www.transfernewslive.com/transfer-news/arsenal-make-major-breakthrough-in-pursuit-of-nico-paz/",
+      "title": "Bayern Munich make fresh attempt to sign Liverpool star",
+      "link": "https://www.transfernewslive.com/transfer-news/bayern-munich-make-fresh-attempt-to-sign-liverpool-star/",
       "description": "",
       "source_id": "ddl",
       "source_name": "Deadline Day Live",
       "byline": "Transfer News Live",
       "pub_date_raw": "",
-      "epoch": 1796571850.8627098,
+      "epoch": 1796594053.9298224,
       "approx_time": true
     },
     {
-      "title": "Liverpool: Hansi Flick makes 23-word Barcelona statement as Reds transfer chances revealed - Football365",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZkU5OFhQVXY1UF9heFoyNFhxcGsyNmtSU2pwN3ppMUlUdWswRkZNbHNQbXlQYURkS1F6eC1abzREZWN2SWtoekQwR2RwbDhRX3RCb3A2NV9GUXNpd1Y1RUZMWG04MEF4Sm8yb3ZKblBLVU9mX2JlZUZMZXBCYU4ySXF6S1hPNTVxS2o3d1J4Yzd4bDlv?oc=5",
-      "description": "Liverpool: Hansi Flick makes 23-word Barcelona statement as Reds transfer chances revealed Football365",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
+      "title": "Transfer rumors, news: Phil Foden facing uncertain future at Man City - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVFlSVNqWk1oanQ5dHBJT3FlRFIxVk9vTlI5NVlHYkplR1kzOFR0THFnR044bEtDbXduc1R1SEFWcnZ5dW1odGFBSkFOLVhfREhvbjNJNlMyX3RiQzNzRWI5NVQ3LW5OVG9OOGFhUm0zN0dqVGpCRDVmRHpRNTM1NmRKVFQwSzk4bTZyTktsdmVHdzlRLU9oUGl4ZjVqNFZveWh2Q05abw?oc=5",
+      "description": "Transfer rumors, news: Phil Foden facing uncertain future at Man City ESPN",
+      "source_id": "espn_fc",
+      "source_name": "ESPN FC",
       "byline": "",
-      "pub_date_raw": "Sun, 06 Dec 2026 15:16:40 GMT",
-      "epoch": 1796570200.0,
-      "approx_time": false
-    },
-    {
-      "title": "Chelsea: Romano makes Estevao January transfer claim \u2013 \u2018I wouldn\u2019t be surprised\u2019 - Football365",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQlVrN0x1bUU5bUZGVkZxSi1MWERCczhmRklicDdmUUh4SVM0eXh1YzR6QXVEaXN4bkVBODhodl9BaXpISEtId1VrZ08xUDI3cTdtQkVPZ2h1czFFTFlteV9DS19TaVJpY1p1NkttRmxDTnhqV2dVc0hHZXBLanJZREkwVWM?oc=5",
-      "description": "Chelsea: Romano makes Estevao January transfer claim \u2013 \u2018I wouldn\u2019t be surprised\u2019 Football365",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
-      "byline": "",
-      "pub_date_raw": "Sun, 06 Dec 2026 15:02:40 GMT",
-      "epoch": 1796569360.0,
-      "approx_time": false
-    },
-    {
-      "title": "Chelsea reach final decision on selling Estevao to PSG as Romano gives key update - TEAMtalk",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0VxOUxKVGpXQlV6MkJzSkh3SDdXb1pOUFdwRWdHbDFTRUhkLU8tZjF2NUFZYkhFQUVRbE1Xc3pRY1M0NjBvc0ItMUhTNVI3VWZhQWVOaDJBWldTeG5GWkxsUjVIa3hoSy1xdVpxVE01RmNlZ3dMdXhpdmRTMW5iN19hMlBSNG5acGNXMmUzd0xxbS1lMkRoVzFGQnhIQQ?oc=5",
-      "description": "Chelsea reach final decision on selling Estevao to PSG as Romano gives key update TEAMtalk",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
-      "byline": "",
-      "pub_date_raw": "Sun, 06 Dec 2026 12:31:44 GMT",
-      "epoch": 1796560304.0,
+      "pub_date_raw": "Sun, 06 Dec 2026 17:17:00 GMT",
+      "epoch": 1796577420.0,
       "approx_time": false
     },
     {
@@ -409,39 +376,6 @@
       "approx_time": false
     },
     {
-      "title": "\u201cI wouldn\u2019t be surprised\u2026\u201d \u2013 Fabrizio Romano makes major Chelsea transfer claim - CaughtOffside",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWVNPb1UzTVJHOHBDMXAyNlZKME5NUEN1OTlucWpEcl8tNlNXck9qMy02a0txdGFpVHFYdFJNdmVzUVMxejZDUlczZE9NSTRHVWZra1RKcHJxQVVvbFZZbWNYcU42T1hjZHNzMkl4NVNVdW10dmdIdlNpNnpYUmpYUnp3VVZJY2Zt0gGOAUFVX3lxTE5NOFdzQXBtQUVnMTRVZFBmSnBVc05oRHQtdjRlSldnSFFyWVZmSks3eEpTcXdFVWdnU3JfTmt3UEFBWjZIVThqSzB0TWZ5SU9wQktDUlp4emFmLWNPYWU5dUF0WFNiMUh4d3Q1SnNESzlaSkJKbGZmTEZfNG43Slh2c1ZsM29NWjgzTThMWEE?oc=5",
-      "description": "\u201cI wouldn\u2019t be surprised\u2026\u201d \u2013 Fabrizio Romano makes major Chelsea transfer claim CaughtOffside",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
-      "byline": "",
-      "pub_date_raw": "Sun, 06 Dec 2026 11:22:18 GMT",
-      "epoch": 1796556138.0,
-      "approx_time": false
-    },
-    {
-      "title": "Transfer rumors, news: Phil Foden facing uncertain future at Man City - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVFlSVNqWk1oanQ5dHBJT3FlRFIxVk9vTlI5NVlHYkplR1kzOFR0THFnR044bEtDbXduc1R1SEFWcnZ5dW1odGFBSkFOLVhfREhvbjNJNlMyX3RiQzNzRWI5NVQ3LW5OVG9OOGFhUm0zN0dqVGpCRDVmRHpRNTM1NmRKVFQwSzk4bTZyTktsdmVHdzlRLU9oUGl4ZjVqNFZveWh2Q05abw?oc=5",
-      "description": "Transfer rumors, news: Phil Foden facing uncertain future at Man City ESPN",
-      "source_id": "espn_fc",
-      "source_name": "ESPN FC",
-      "byline": "",
-      "pub_date_raw": "Sun, 06 Dec 2026 09:54:00 GMT",
-      "epoch": 1796550840.0,
-      "approx_time": false
-    },
-    {
-      "title": "Liverpool submit offer as Fabrizio Romano confirms unexpected deal now possible - TEAMtalk",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTUxCRU5teXMyUzRYbFo0clJDdTllVVZISW4xNUtwRzBsSjZ4TmFxRENBZF8ybUN3a0xSaWdHdmJYczRSNDhyV0FtSVhOeHFodnhZRm9DbDZpSHd4MnJ5NTFmUmJOVkNVRUxvdGxJdUx5V3lqTUFKOW5Xd1pNYjBPcEFfM2VVYUJhY25wQWEzclZ5Z2R2c2F4U21DbEs5QQ?oc=5",
-      "description": "Liverpool submit offer as Fabrizio Romano confirms unexpected deal now possible TEAMtalk",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
-      "byline": "",
-      "pub_date_raw": "Sat, 05 Dec 2026 16:49:53 GMT",
-      "epoch": 1796489393.0,
-      "approx_time": false
-    },
-    {
       "title": "Romano Details Real Madrid Move for Man United Prospect JJ Gabriel - cwibc.co.id",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZOWV0amZKSzFkd2RKalpGM21mRHhUeDQ4SFpmUzRwclk1Vk15TUhnc25pRFVNN1h0Zk5UWEFRNlVpd2VaTXFxb29BaWVTNkxJZUpsaElTWEFCZlY0aGIwLUh5RkQ?oc=5",
       "description": "Romano Details Real Madrid Move for Man United Prospect JJ Gabriel cwibc.co.id",
@@ -464,17 +398,6 @@
       "approx_time": false
     },
     {
-      "title": "Man Utd \u2018furious\u2019 about deal that\u2019s about to happen \u2013 Fabrizio Romano - TEAMtalk",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU90eUVfUFVHNTZrbmgweFBBRFpiNlFsTUIzN1JOUHZRNFh3N1RNbWpNZ0pqcDhfOE4xMlIxcVAxaU5oYTZGam5ERUNRRWNxRms5WG1GZy1wcjFyaGZpcENsUGk2VDdCM0RqWWN2ZXhFTl9mS2ZVOGRsRlJGd3gtS1pOd0JERUhkSHJVOTZZQnc5b3B2d0NQcUtPejNaTFZlcXNfLUxEQzU?oc=5",
-      "description": "Man Utd \u2018furious\u2019 about deal that\u2019s about to happen \u2013 Fabrizio Romano TEAMtalk",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
-      "byline": "",
-      "pub_date_raw": "Fri, 04 Dec 2026 23:32:29 GMT",
-      "epoch": 1796427149.0,
-      "approx_time": false
-    },
-    {
       "title": "Man Utd Transfer News Today: Triple deal ignites as \u20ac45m signing approved - LiveScore",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdVJicmhnNTNpcmRqN25YVHJmcGRLdEdvcGo0UFlNSFZaeTk0SU5kMlVSMU5NdFgwM3ZJT0g0RWt0aXN3TDRhTUY3UGxYYk5HdDNjQmJ0czFhVVp0cFNLYWxPWFlTNmJqS1pDbk1kQW1jZ3VDeE9aTjMybEExU3hQVVBIb3c3QkJBTDFzUFlfQ3Q1ZTRvZG42dF9PblRVSTVVSERWaUFUTVFNSk9tY0ppT1BQWWFhb2xpVkNMUkZoZWRycnM0NVZoU2lPLUxId3lpemN2ZHd2UFRYMWpXTUNqSmxB?oc=5",
       "description": "Man Utd Transfer News Today: Triple deal ignites as \u20ac45m signing approved LiveScore",
@@ -483,17 +406,6 @@
       "byline": "",
       "pub_date_raw": "Fri, 04 Dec 2026 23:32:19 GMT",
       "epoch": 1796427139.0,
-      "approx_time": false
-    },
-    {
-      "title": "Do Bayern need to enter the transfer market despite victory vs. Paderborn? - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODd6UnNGcS1SeHUyel9WUEdLNUYtNjFVSXcwcUVWeG8tam5RYlFqazlWVlJscjJRc0x1UEJlM1B5eUFUQ1E4T21uRVA3eXlUbktLb04tTlNOa01kY0thbjNUcHdqRVEyUmJaWEpHRFdYcXpJT1U1NDhOSnNQQ3RsUjh0VFgwZFI2TEJoTWxIenlSSFhZZHdEeDhTd1NLdEs4QVRmVFBR?oc=5",
-      "description": "Do Bayern need to enter the transfer market despite victory vs. Paderborn? ESPN",
-      "source_id": "espn_fc",
-      "source_name": "ESPN FC",
-      "byline": "",
-      "pub_date_raw": "Fri, 04 Dec 2026 22:53:06 GMT",
-      "epoch": 1796424786.0,
       "approx_time": false
     },
     {
@@ -508,25 +420,25 @@
       "approx_time": false
     },
     {
-      "title": "Watch brand new Ask Fabrizio Romano only on DAZN - DAZN",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORHpjOG5BWl9BaEltZmdyRDd5ZWFOZEhlTkF5S1V2bjJxTjZlSndCb0pGZjBfVHQ1akxtS21HX3hYQzdfMktkdEx1NWFnbm1fVWtLbWpmRDA1YmpFQ2N6aUdwQWNUeFhZS3AwYWZfdk1lN1RWQkhJTHpxcFhDRnZJSG15U2JRbnU5X242UWk2ZEhvQVl2a0J4V3Z5TkRpcHVNSk5FSmZuYlJ6ZlE?oc=5",
-      "description": "Watch brand new Ask Fabrizio Romano only on DAZN DAZN",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
-      "byline": "",
-      "pub_date_raw": "Fri, 04 Dec 2026 17:34:50 GMT",
-      "epoch": 1796405690.0,
-      "approx_time": false
-    },
-    {
       "title": "Man Utd \u2018step up new signing talks\u2019 ahead of imminent transfer audition - London Evening Standard",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGVlYVVfMVFlcFJDOE9Lc2pucGZZOFNmaWY3bmJrQ1BSeDZCV1pSNjhvVXlEUWRKcU0yaVliMGNvYUM3RnlVMTNBcFBMMm5WYVNMZnlJTHNuRDA1ZUlGeTBYTU42R2tqUU1DeUlHNllWdE9iU1JDbkVqTW51NUtudzBuX0pIVGxETW9ZbHM4RXFTLUh1cVE?oc=5",
       "description": "Man Utd \u2018step up new signing talks\u2019 ahead of imminent transfer audition London Evening Standard",
       "source_id": "romano",
       "source_name": "Fabrizio Romano",
       "byline": "",
-      "pub_date_raw": "Fri, 04 Dec 2026 17:04:13 GMT",
-      "epoch": 1796403853.0,
+      "pub_date_raw": "Fri, 04 Dec 2026 19:38:37 GMT",
+      "epoch": 1796413117.0,
+      "approx_time": false
+    },
+    {
+      "title": "Watch brand new Ask Fabrizio Romano only on DAZN - DAZN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY0hEeFp0eXIwbmZwUkNVeVgwOFdJR2M1ZE9lbHkybHozQU9NTThuazdXWGhJX2hsNXpVTm5leURjZjB4eDN0ZS16QVAwdjlfRXhKdkh2OHptQnFSZDBQZzN5RklhNVJuUEpSRW1RN2RpUGJYcXhVR1FialAxRlg2dDlzR0Z5RXczSkVYcGNIeVpEY0FvenR6QW43S1FXejJGZVlncm5paXg?oc=5",
+      "description": "Watch brand new Ask Fabrizio Romano only on DAZN DAZN",
+      "source_id": "romano",
+      "source_name": "Fabrizio Romano",
+      "byline": "",
+      "pub_date_raw": "Fri, 04 Dec 2026 17:34:50 GMT",
+      "epoch": 1796405690.0,
       "approx_time": false
     },
     {
@@ -538,28 +450,6 @@
       "byline": "",
       "pub_date_raw": "Fri, 04 Dec 2026 15:30:00 GMT",
       "epoch": 1796398200.0,
-      "approx_time": false
-    },
-    {
-      "title": "Man Utd: Spain star reaches decision on joining Red Devils as Romano reveals INEOS 'offered' three strikers - TEAMtalk",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2VIV2NfWG1IRFNWeEVIb0U4VEdJMTdiQkg3WVUxUlRvTGZTdlBzeUZ1cjZaMTFIXzRfVkRUSHpvbGtDUG91Qnc0TjJrTDFZRjY4alNaWF9Ec002TjBLejJMaEp5bUJmMmlOV1JQUmkxVFFSSGtlZ2hPSG5QN3VwVk94Rm56dHk4b0pueEE2VDU2QjhkVFd2Y3VRTFhkS0E3ODVGckFMVWo3d0laYXhRNDFCcEttLV9EbVl0a2ZlRQ?oc=5",
-      "description": "Man Utd: Spain star reaches decision on joining Red Devils as Romano reveals INEOS 'offered' three strikers TEAMtalk",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
-      "byline": "",
-      "pub_date_raw": "Fri, 04 Dec 2026 14:24:39 GMT",
-      "epoch": 1796394279.0,
-      "approx_time": false
-    },
-    {
-      "title": "Endrick snubs Arsenal as he chooses his next club - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTB1UFlzUVp0RlNCS3NKQ3RCb25MVGh6NGVNY1VzZkx4T09tZmI3RVJ1MTgxaXFkQkpfOTFwQjAzblpGd3FvLUVFNHR1S0lZLVpnS1ZyMnR4OE5FVjBRYzQ2ZVlJaDdLX1N3UC1wSy1xQW1wQkdKRDg4eGpmaDd0dXRRbXhGSHB4VlVucEpxUDhxcDhi?oc=5",
-      "description": "Endrick snubs Arsenal as he chooses his next club Yahoo Sports",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
-      "byline": "",
-      "pub_date_raw": "Fri, 04 Dec 2026 13:51:27 GMT",
-      "epoch": 1796392287.0,
       "approx_time": false
     },
     {
@@ -582,6 +472,17 @@
       "byline": "",
       "pub_date_raw": "Fri, 04 Dec 2026 12:10:00 GMT",
       "epoch": 1796386200.0,
+      "approx_time": false
+    },
+    {
+      "title": "Why Fabrizio Romano Is Changing Here We Go - backpagefc.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZU5kYjRKY1Y4M2FZeFEyNmVaN2lQQURtczZNYmh5WlpiRDA3VGhaYnlOQWRzNGEwdnhXcHplbkViYkpzXzVZWmtFekFJQ040eFk4YUpRdEpSdHFMYXo3eWdwdzI2d2Y5cC1YMFBaYUdiMDZKUmxIbGdLTUNCM09YVjdBOVNieE0xcXVWY0FDY0pVV1lidkJj?oc=5",
+      "description": "Why Fabrizio Romano Is Changing Here We Go backpagefc.com",
+      "source_id": "romano",
+      "source_name": "Fabrizio Romano",
+      "byline": "",
+      "pub_date_raw": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "epoch": 1796371200.0,
       "approx_time": false
     },
     {
@@ -706,6 +607,17 @@
       "approx_time": false
     },
     {
+      "title": "Jason Wilcox leaves role as Man Utd director of football - David Ornstein - www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY0t6a3RyNFFHOFNheW9IYkdqQXZvdHpQRGpyRk1YcFU4TWxUSENTYWNrZS1ZaTQySGlwRkhCNHpseFA4MVhsTWYwSmJWSFZTQjVEeHBNNkRkSUJ1WUlCRXU5YWZUZDNYR0tmRWdETHV2NWdCLU9zZ0ZuWlA0b1dqb0RHSzFqZ3NIYVg2Unlhc0dXUXVBX1JXUGFlbXNHZ3lMMnJQM1d0T09aN2ZEQW5vbGh3SGpFTHFUT2tkcURTVk9oU2xZWk81NzFfbDVObDJJWjhFaExqYUpFZUxZSldQYkpzWVZpUnVNaUE?oc=5",
+      "description": "Jason Wilcox leaves role as Man Utd director of football - David Ornstein www.footballtransfers.com",
+      "source_id": "ornstein",
+      "source_name": "David Ornstein",
+      "byline": "",
+      "pub_date_raw": "Tue, 01 Dec 2026 15:01:00 GMT",
+      "epoch": 1796137260.0,
+      "approx_time": false
+    },
+    {
       "title": "Liverpool transfer news: LIVE updates, rumours and deals - ESPN Global",
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOejI0X1RBRV9VWFBXbXZtWEZsVGpMME1Mb2JsZDE0cHFZdUJZNVNjbkg5eGZwaHVwRnZuazBsUm5DU3RwZHJiV1VPd2V5d25sSHkybWh5VFdveUFQTjNPTEx1VHN6VXI5bkhPMzhSdGRQVWtsc3dGSXF0VEM3clB6SzkzcEdtb2VqUW5RRFRld01GdG13S0tnZ1M3LTJ2MlczMEU2ZG1KaGpLOHVoT3kzYVJId292TkRPUF9kSHZQb196RmRobWNxMHh6M21Yd3pxUjI4MDFxY29qSHdvR1pNVXBrTml2ZTJMRXprWlpTMTFQbnRQX29lUUpzWEVuQWU4Z1ZpZUZwdHlnRzZsdW0tVWln?oc=5",
       "description": "Liverpool transfer news: LIVE updates, rumours and deals ESPN Global",
@@ -813,17 +725,6 @@
       "byline": "",
       "pub_date_raw": "Fri, 27 Nov 2026 16:20:39 GMT",
       "epoch": 1795796439.0,
-      "approx_time": false
-    },
-    {
-      "title": "Transfer rumors, news: Chelsea, Tottenham eye move for Kumbedi - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUEZ6cjZWMzVqZ25oU1I3QnQwczhRVG1rQ1plY2FzaUhtNGxTU3Y3bEJ5WTl1U2dkOHVWSGg5VUpyRXltcGtKZzVDUWpMU1p6Nm1uTmJGc3VyNDktVGRocnVJODlxa3NLRVVPdmJWOFhUNTAtYmJoc25iNkpQTGVvQXRxdGRFV1FmRWl1TVp0Mkk3clBtRDJSS2FiSEgwSUc1d29iR2tkYXg?oc=5",
-      "description": "Transfer rumors, news: Chelsea, Tottenham eye move for Kumbedi ESPN",
-      "source_id": "espn_fc",
-      "source_name": "ESPN FC",
-      "byline": "",
-      "pub_date_raw": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "epoch": 1795766400.0,
       "approx_time": false
     },
     {
@@ -1014,20 +915,20 @@
       "approx_time": false
     },
     {
-      "title": "Fabrizio Romano confirms Man United want to sign forward in January - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMV9JakRqNGgwMW9HM1drcWVQQ3FMUUxscXhCWlEzVkoyazNoZnQ0UnJRdHV4NXlkdks5NU1PR2tSZXItNy1Qb0dFRUhWbmN6dG5sSW10ZWtBMzhpNkQtOXJCblBKLVV3bW15Q3RZcHV2Y1dGVzh5UncyQzhMYnpQOXpxNUVpeHpzdlcwOA?oc=5",
-      "description": "Fabrizio Romano confirms Man United want to sign forward in January Yahoo Sports",
-      "source_id": "romano",
-      "source_name": "Fabrizio Romano",
+      "title": "Arsenal transfer news: David Ornstein drops interesting update on Eli Junior Kroupi ahead of January - Sports Mole",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeHBlU1BNVGNveTN6THpJQmhfRFkzdzhlVU0yUVVFSHd4Q0phcHVBTmpOWmFSMnJpYlpLYzFOWE5od2d5ZnE3bmxadzdtbmY4X0xkMVA3SjNyMUZsR0lLWHRZZmZrMlUzUEVtZmxMajVkUVQ3NFZnNGYtT3FCR1JUYUhIVXJLRy1nNUNtdFZhTTFWeDlodldXbjNMM29vMlV5X2lkdWxkZ25Na0U0QW9fMEZmUnViZUlXNjBCam80aDZFZlhWSVY1VGVCbmUwTWtXbEdHTVFwdXRMMXZuOWVXdUZJUHRyQXR3ZVpGbWhQYXJqNU0?oc=5",
+      "description": "Arsenal transfer news: David Ornstein drops interesting update on Eli Junior Kroupi ahead of January Sports Mole",
+      "source_id": "ornstein",
+      "source_name": "David Ornstein",
       "byline": "",
-      "pub_date_raw": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "epoch": 1794902400.0,
+      "pub_date_raw": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "epoch": 1794988800.0,
       "approx_time": false
     },
     {
-      "title": "Fabrizio Romano Transfer News: Hall to Man Utd truth, Arsenal agreement, Real Madrid's next signing - LiveScore",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNajlhZU10N3R3NjF1YUw2WWNRd3plaEV5SE9VNERZU2VySGQ2OG1GZHctV1otUXhTMXhHb2RscUVIdmFlQkpjOExxX3k4dnJXSkVydlJrV1FVSG45S1hkRDJUNXpXV1BPQUpMLVBVYm1TZUxGMGdGLWhQeU5qVWR3U1BjS1pOem1pS1hFTDhlV2g1QjRXekRSRHlvREN1TTN2YnJyaGUxNmNDOXlDT3JvMHlOQWxVWnVkNlpscF9pRlJZTGtJWlk4S2hKQXBkYnA2ZHAzeXVkT3pjOHBNLTNzYWEwaUx5OHN4VTRLTlZISXJsckx4Sm1BX0RsYTJrTHdjUHc?oc=5",
-      "description": "Fabrizio Romano Transfer News: Hall to Man Utd truth, Arsenal agreement, Real Madrid's next signing LiveScore",
+      "title": "Fabrizio Romano confirms Man United want to sign forward in January - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMV9JakRqNGgwMW9HM1drcWVQQ3FMUUxscXhCWlEzVkoyazNoZnQ0UnJRdHV4NXlkdks5NU1PR2tSZXItNy1Qb0dFRUhWbmN6dG5sSW10ZWtBMzhpNkQtOXJCblBKLVV3bW15Q3RZcHV2Y1dGVzh5UncyQzhMYnpQOXpxNUVpeHpzdlcwOA?oc=5",
+      "description": "Fabrizio Romano confirms Man United want to sign forward in January Yahoo Sports",
       "source_id": "romano",
       "source_name": "Fabrizio Romano",
       "byline": "",
@@ -1052,17 +953,6 @@
       "description": "Fabrizio Romano reveals first Man Utd January exit is at the \u2018final stages\u2019 utdreport",
       "source_id": "romano",
       "source_name": "Fabrizio Romano",
-      "byline": "",
-      "pub_date_raw": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "epoch": 1794902400.0,
-      "approx_time": false
-    },
-    {
-      "title": "David Ornstein\u2019s The Athletic FC Q&A: Kroupi\u2019s future and would Arsenal go back in for Vinicius Jr? - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUmFfSEZ5VUtJRzQwTXpfMDc0c3JpcVVWVTAtTlJrU0R5YU5aYkZpRmxvSUNSZ2lqMFBPMk9GNElQZ1hYSHZUWGt0M2oyZkNFNkUzblNEZmZJeVpDaUR5c0RuME94VWI2bUViY0NKTU9MUEVPNGRvaTJiSmpJcm1aWlluTU4yeVlyMVRMQkQwN25tdw?oc=5",
-      "description": "David Ornstein\u2019s The Athletic FC Q&A: Kroupi\u2019s future and would Arsenal go back in for Vinicius Jr? The New York Times",
-      "source_id": "ornstein",
-      "source_name": "David Ornstein",
       "byline": "",
       "pub_date_raw": "Tue, 17 Nov 2026 08:00:00 GMT",
       "epoch": 1794902400.0,
@@ -1102,17 +992,6 @@
       "approx_time": false
     },
     {
-      "title": "The Athletic FC: Ask David Ornstein your questions - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaUYxT1pxblcyOWVxQTFIQVdkZXBrdnRPQ0xIck9jeGtoLWloaWl4ckx2SnlUU0ZOYmMxZlVhRWd2eWo5M3hfV1JzWmNfNlE3N2FRSURibGdtUFhtMkJ3d3RKYXBnMmU5d2xLWk4zcWRzRjRjeHhvdkV4Rk9kbUsyMEpKbU1xV3RJX0prSjVvaVppSnVZ?oc=5",
-      "description": "The Athletic FC: Ask David Ornstein your questions The New York Times",
-      "source_id": "ornstein",
-      "source_name": "David Ornstein",
-      "byline": "",
-      "pub_date_raw": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "epoch": 1794816000.0,
-      "approx_time": false
-    },
-    {
       "title": "Transfer rumors, news: Will Bruno Fernandes stay put at Man United? - ESPN",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdE1EdFUxR2tsNWNScVc0cHJZYjJRSndaSWxVcHdZZUdYcFNRcFhMZG1yOWUxMXMwVXJJcmotcGxJaFZkaHVMdkdTcmhwRUsyVTZXRHVCQkstTmNhN3N1NWpvZVk5ZU9iT2EyMmVnNk53aW5hT1hTWTl4X3JjZEtscFl6YzNwSllGVGpLWjBnQWdwZW9MWmIxWG9mb01mR3R5WGRWMUVn?oc=5",
       "description": "Transfer rumors, news: Will Bruno Fernandes stay put at Man United? ESPN",
@@ -1143,6 +1022,17 @@
       "byline": "",
       "pub_date_raw": "Fri, 13 Nov 2026 08:00:00 GMT",
       "epoch": 1794556800.0,
+      "approx_time": false
+    },
+    {
+      "title": "Transfer rumors, news: Liverpool eye move for Brentford's Diouf - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWklCT0g0X0hOcTBUd2N4ZVZTV2tUaHFBR2NkcmktSlZRU1hYSmVCaDBPZTlFNExHWXdBOEJxUGlPai1IMDdubjVFZUxjbG9zM010OUZVb0U3OFlpM0JqWWt0YlpRWS1LNGdIMGVWQlE4aGgteG8yTi1Gak5wWjZMWDdVXzVYMm9LZXp5a2Q4N09PTEQ2WDdLZjFhUGJMSnh2SF9CX3g1REQ2OGc?oc=5",
+      "description": "Transfer rumors, news: Liverpool eye move for Brentford's Diouf ESPN",
+      "source_id": "espn_fc",
+      "source_name": "ESPN FC",
+      "byline": "",
+      "pub_date_raw": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "epoch": 1794470400.0,
       "approx_time": false
     },
     {
@@ -1195,6 +1085,17 @@
       "description": "Barcelona target 24-year-old Arsenal ace but Fabrizio Romano delivers transfer verdict LiveScore",
       "source_id": "romano",
       "source_name": "Fabrizio Romano",
+      "byline": "",
+      "pub_date_raw": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "epoch": 1794211200.0,
+      "approx_time": false
+    },
+    {
+      "title": "The Athletic FC: Ask David Ornstein your questions - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaUYxT1pxblcyOWVxQTFIQVdkZXBrdnRPQ0xIck9jeGtoLWloaWl4ckx2SnlUU0ZOYmMxZlVhRWd2eWo5M3hfV1JzWmNfNlE3N2FRSURibGdtUFhtMkJ3d3RKYXBnMmU5d2xLWk4zcWRzRjRjeHhvdkV4Rk9kbUsyMEpKbU1xV3RJX0prSjVvaVppSnVZ?oc=5",
+      "description": "The Athletic FC: Ask David Ornstein your questions The New York Times",
+      "source_id": "ornstein",
+      "source_name": "David Ornstein",
       "byline": "",
       "pub_date_raw": "Mon, 09 Nov 2026 08:00:00 GMT",
       "epoch": 1794211200.0,
